@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+:root{
+  --grad-1: linear-gradient(135deg,#6a11cb 0%, #2575fc 100%);
+  --grad-2: linear-gradient(135deg,#ff7e5f 0%, #feb47b 100%);
+  --card-grad: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+}
+*{font-family:'Inter',sans-serif;}
+body{background:#f5f7fb;color:#0f1724}
+.site-header .carousel-item img{height:320px;object-fit:cover;filter:brightness(.7)}
+.site-header .carousel-caption{background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.25));padding:10px;border-radius:8px}
+.nav-gradient{background:var(--grad-1);border-radius:8px;margin:10px 0}
+.iframe-content{height:520px;border-radius:12px;border:none;box-shadow:0 8px 24px rgba(10,10,20,.08)}
+.card-gradient{background:var(--card-grad);border:none;backdrop-filter:blur(6px)}
+.profile-photo{width:180px;height:180px;object-fit:cover;box-shadow:0 8px 24px rgba(37,117,252,.18)}
+.footer{background:var(--grad-2);color:#fff;margin-top:20px}
+.external-links a{color:#ffffffcc;text-decoration:none}
+.external-links a:hover{color:#fff}
+@media(max-width:767px){.iframe-content{height:420px}.site-header .carousel-item img{height:200px}}
